@@ -1,0 +1,113 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: 'class',
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  theme: {
+    extend: {
+      colors: {
+        lavender: {
+          50: '#f6f3fb',
+          100: '#ebe4f6',
+          200: '#d9caed',
+          300: '#c3aae2',
+          400: '#ab88d3',
+          500: '#9269c0',
+          600: '#7650a3',
+          700: '#5e3f84',
+          800: '#4c3369',
+          900: '#3d2955',
+        },
+        blossom: {
+          50: '#fff2f5',
+          100: '#ffe1e9',
+          200: '#ffc3d3',
+          300: '#ff9fb8',
+          400: '#fb789a',
+          500: '#ef5580',
+          600: '#d43a66',
+          700: '#ab2a52',
+          800: '#812041',
+          900: '#5c1732',
+        },
+        sky: {
+          50: '#f0f9fd',
+          100: '#dcf0fa',
+          200: '#b7e2f4',
+          300: '#8ed1ec',
+          400: '#5fbade',
+          500: '#3ea1c9',
+          600: '#2f81a7',
+          700: '#296884',
+          800: '#25546a',
+          900: '#204558',
+        },
+        peach: {
+          50: '#fff6ee',
+          100: '#ffe9d5',
+          200: '#ffd0a8',
+          300: '#ffb072',
+          400: '#fd8e42',
+          500: '#f56f22',
+          600: '#d95415',
+          700: '#b33f13',
+          800: '#8f3316',
+          900: '#752c15',
+        },
+        ink: {
+          50: '#f6f5f8',
+          100: '#e7e4ee',
+          200: '#c9c2d6',
+          300: '#a396b6',
+          400: '#7c6a94',
+          500: '#5f4d78',
+          600: '#493a5f',
+          700: '#382c4a',
+          800: '#241c30',
+          900: '#150f1e',
+        },
+      },
+      fontFamily: {
+        display: ['"Playfair Display"', 'serif'],
+        body: ['"Nunito"', 'sans-serif'],
+        script: ['"Caveat"', 'cursive'],
+      },
+      boxShadow: {
+        glass: '0 8px 32px 0 rgba(93, 63, 130, 0.15)',
+        glow: '0 0 40px rgba(196, 170, 226, 0.45)',
+      },
+      backdropBlur: {
+        xs: '2px',
+      },
+      keyframes: {
+        float: {
+          '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+          '50%': { transform: 'translateY(-18px) rotate(3deg)' },
+        },
+        floatSlow: {
+          '0%, 100%': { transform: 'translateY(0px) translateX(0px)' },
+          '50%': { transform: 'translateY(-12px) translateX(8px)' },
+        },
+        drift: {
+          '0%': { transform: 'translateX(-10vw) translateY(0)' },
+          '100%': { transform: 'translateX(110vw) translateY(-40px)' },
+        },
+        sparkle: {
+          '0%, 100%': { opacity: 0.2, transform: 'scale(0.8)' },
+          '50%': { opacity: 1, transform: 'scale(1.2)' },
+        },
+        shimmer: {
+          '0%': { backgroundPosition: '-200% 0' },
+          '100%': { backgroundPosition: '200% 0' },
+        },
+      },
+      animation: {
+        float: 'float 6s ease-in-out infinite',
+        floatSlow: 'floatSlow 9s ease-in-out infinite',
+        drift: 'drift 22s linear infinite',
+        sparkle: 'sparkle 2.4s ease-in-out infinite',
+        shimmer: 'shimmer 3s linear infinite',
+      },
+    },
+  },
+  plugins: [],
+}
